@@ -44,11 +44,19 @@
         "scorer": null,
         "assist": null,
         "ownGoal": false,
-        "description": "Gol desde el saque de centro: Jon estaba hablando con un defensa y no le dio tiempo a colocarse en la portería.",
         "updatedAt": "2026-12-01T00:00:00.000Z"
       },
       "e03": {
         "order": 3,
+        "matchId": "2026_2027_cup01",
+        "seasonId": "2026_2027",
+        "type": "FAIL",
+        "player": "jon_ortiz_de_urbina",
+        "description": "Gol desde el saque de centro: Jon estaba hablando con un defensa y no le dio tiempo a colocarse en la portería.",
+        "updatedAt": "2026-12-01T00:00:00.000Z"
+      },
+      "e04": {
+        "order": 4,
         "matchId": "2026_2027_cup01",
         "seasonId": "2026_2027",
         "type": "GOAL",
@@ -58,8 +66,8 @@
         "ownGoal": false,
         "updatedAt": "2026-12-01T00:00:00.000Z"
       },
-      "e04": {
-        "order": 4,
+      "e05": {
+        "order": 5,
         "matchId": "2026_2027_cup01",
         "seasonId": "2026_2027",
         "type": "PENALTY",
@@ -83,7 +91,7 @@
         "goalsProvoked": 0,
         "penaltiesProvoked": 0,
         "saves": 1,
-        "fails": 0,
+        "fails": 1,
         "cleanSheets": 1.0,
         "yellowCards": 0,
         "redCards": 0,
