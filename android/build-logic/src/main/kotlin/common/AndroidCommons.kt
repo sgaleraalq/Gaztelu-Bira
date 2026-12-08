@@ -45,7 +45,11 @@ internal fun Project.applyCommonConfiguration(
     val sdkTarget = getTargetSdkVersion()
 
     extension.apply {
-        compileSdk = getCompileSdkVersion()
+        compileSdk {
+            version = release(getCompileSdkVersion()) {
+                minorApiLevel = 1
+            }
+        }
 
         when (this) {
             is ApplicationExtension -> {

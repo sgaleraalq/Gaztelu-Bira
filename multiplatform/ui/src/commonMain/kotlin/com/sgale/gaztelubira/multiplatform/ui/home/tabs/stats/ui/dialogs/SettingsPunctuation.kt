@@ -254,12 +254,16 @@ private fun PunctuationSlider(
         )
     }
 
+    val valueRange = 0f..(possibleValues.size - 1).toFloat()
+    val sliderState = remember(steps, valueRange) {
+        SliderState(value = currentIndex.toFloat(), steps = steps, trackRange = valueRange)
+    }
+    sliderState.value = currentIndex.toFloat()
+
     Slider(
-        modifier = modifier,
-        value = currentIndex.toFloat(),
+        state = sliderState,
         onValueChange = { onValueChanged(it) },
-        valueRange = 0f..(possibleValues.size - 1).toFloat(),
-        steps = steps,
+        modifier = modifier,
         colors = sliderColors,
         thumb = { thumb() },
         track = { track(it) }
